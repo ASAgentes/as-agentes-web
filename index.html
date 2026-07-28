@@ -1,23 +1,168 @@
-<!DOCTYPE html><html lang="es"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AS Agentes</title>
-<link rel="stylesheet" href="css/style.css">
-</head><body>
-<header><div class="wrap"><h2>AS Agentes</h2><nav><a href="#hero">Inicio</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav></div></header>
-<section id="hero" class="hero"><div class="wrap hero-grid">
-<div><h1>Protege tu presente.<br>Construye tu futuro.</h1>
-<p>Asesor patrimonial especializado en seguros y planes personales de retiro.</p>
-<a class="btn" href="#contacto">Agenda una asesoría gratuita</a>
-<a class="btn2" href="https://wa.me/529932078217">WhatsApp</a></div>
-<div class="photo"><img src="assets/sergio.png" alt="Sergio"></div></div></section>
-<section id="servicios" class="wrap"><h2>Servicios</h2><div class="cards">
-<div class="card"><h3>Seguro de Vida</h3></div>
-<div class="card"><h3>PPR</h3></div>
-<div class="card"><h3>Protección Patrimonial</h3></div>
-</div></section>
-<section id="contacto" class="wrap"><h2>Contacto</h2>
-<form id="contactForm">
-<input placeholder="Nombre"><input placeholder="Correo">
-<textarea placeholder="Mensaje"></textarea>
-<button>Enviar</button></form></section>
-<script src="js/app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sergio Ayala | Agente Profesional de Seguros</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fuente de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header>
+        <div class="logo-container">
+            <img src="Logo.png.png" alt="Logo AS Agentes" class="logo">
+            <span class="brand-name">SERGIO AYALA</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#portafolio">Servicios</a></li>
+                <li><a href="#ppr">PPR</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección 1: Hero -->
+    <section id="hero" class="section hero-bg">
+        <div class="hero-content">
+            <h1>¡HOLA! SOY <br><span>SERGIO AYALA</span></h1>
+            <h2>Tu Agente Profesional de Seguros y Asesoría</h2>
+            <p>Proporcionando soluciones personalizadas y confianza para proteger lo que más valoras. Mi compromiso es tu tranquilidad.</p>
+            <div class="cta-buttons">
+                <a href="#contacto" class="btn btn-primary">CONOCER SERVICIOS</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="020226-Aya-SesionFotos-Pao-3 (1).jpg" alt="Sergio Ayala">
+        </div>
+    </section>
+
+    <!-- Sección 2: Perfil y Biografía -->
+    <section id="sobre-mi" class="section bg-light">
+        <div class="bio-container">
+            <div class="bio-text">
+                <h2>PROTEGE TU PRESENTE.<br>CONSTRUYE TU FUTURO.</h2>
+                <div class="cnsf-badge">
+                    <strong>Asesoría Certificada por la CNSF</strong><br>
+                    Cédula C359275
+                </div>
+                <h3>Biografía:</h3>
+                <p>Con más de 10 años de experiencia, <strong>me dedico</strong> a brindar soluciones de protección integral en salud, vida, y finanzas. Mi compromiso es tu tranquilidad y la de tu familia.</p>
+                <div class="action-buttons">
+                    <a href="#" class="btn btn-secondary">🗓️ Agendar en Calendario</a>
+                    <a href="#" class="btn btn-whatsapp">💬 WhatsApp Directo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Trust Badges (Credenciales) -->
+    <section id="credenciales" class="section">
+        <h2 class="text-center">NUESTRAS CREDENCIALES Y VENTAJAS</h2>
+        <div class="grid-4">
+            <div class="card">
+                <h4>🏅 Agente Certificado</h4>
+                <p>Profesional autorizado y capacitado por organismos oficiales.</p>
+            </div>
+            <div class="card">
+                <h4>⭐ Especialista</h4>
+                <p>Experiencia probada en diversos ramos de seguros y finanzas.</p>
+            </div>
+            <div class="card">
+                <h4>💻 Sesiones vía Zoom</h4>
+                <p>Atención personalizada y flexible desde la comodidad de tu hogar.</p>
+            </div>
+            <div class="card">
+                <h4>🔒 Multiaseguradoras</h4>
+                <p>Acceso a las mejores ofertas y coberturas de diversas compañías.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 4: Portafolio de Productos -->
+    <section id="portafolio" class="section bg-light">
+        <h2 class="text-center">NUESTRO PORTAFOLIO DE PRODUCTOS</h2>
+        <div class="filters">
+            <button class="filter-btn active" onclick="filterSelection('all')">Todos</button>
+            <button class="filter-btn" onclick="filterSelection('vida')">Vida y Salud</button>
+            <button class="filter-btn" onclick="filterSelection('ahorro')">Ahorro y Retiro</button>
+            <button class="filter-btn" onclick="filterSelection('auto')">Automóviles</button>
+        </div>
+        
+        <div class="grid-3 portfolio-grid">
+            <div class="card filter-item vida">
+                <h4>❤️ Seguro de Vida</h4>
+                <p>Protección financiera para tus seres queridos ante imprevistos.</p>
+            </div>
+            <div class="card filter-item vida">
+                <h4>🏥 Gastos Médicos Mayores</h4>
+                <p>Cobertura de salud de alta calidad y acceso a los mejores hospitales.</p>
+            </div>
+            <div class="card filter-item ahorro">
+                <h4>🎓 Seguro Educativo</h4>
+                <p>Garantiza la educación de tus hijos sin importar lo que pase.</p>
+            </div>
+            <div class="card filter-item auto">
+                <h4>🚗 Seguro de Auto</h4>
+                <p>Cobertura amplia para tu vehículo, daños materiales y RC.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 5: Producto Estrella (PPR) -->
+    <section id="ppr" class="section highlight-section">
+        <div class="text-center">
+            <h2>PLAN PERSONAL DE RETIRO (PPR)</h2>
+            <h3>TU MEJOR INVERSIÓN ESTRELLA</h3>
+            <p>Asegura un retiro digno, genera rendimientos superiores a la inflación y aprovecha beneficios fiscales exclusivos (Deducible de impuestos).</p>
+            <a href="#" class="btn btn-primary">Cotiza tu PPR Aquí</a>
+        </div>
+    </section>
+
+    <!-- Sección 6: Empresarial / B2B -->
+    <section id="empresarial" class="section">
+        <h2 class="text-center">SOLUCIONES EMPRESARIALES Y CORPORATIVAS</h2>
+        <p class="text-center">Tu socio estratégico en protección B2B</p>
+        <div class="grid-3">
+            <div class="card">
+                <h4>🏢 Seguros de Grupo</h4>
+                <p>Vida y Gastos Médicos para retener y proteger a tu talento.</p>
+            </div>
+            <div class="card">
+                <h4>🚐 Flotillas</h4>
+                <p>Protección integral para los vehículos operativos de tu empresa.</p>
+            </div>
+            <div class="card">
+                <h4>⚖️ Responsabilidad Civil</h4>
+                <p>Protege el patrimonio de tu negocio ante daños a terceros.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 7: Footer -->
+    <footer id="contacto" class="footer">
+        <div class="footer-container">
+            <div class="contact-info">
+                <h3>Contacto Directo</h3>
+                <p>📍 Villahermosa, Tabasco (Cobertura en toda la República)</p>
+                <p>📧 sergio.sa284@gmail.com</p>
+            </div>
+            <div class="legal-info">
+                <h3>Avisos de Privacidad y Términos Legales</h3>
+                <p><strong>Aviso de Privacidad:</strong> Nuestra política de tratamiento de datos personales cumple rigurosamente con la legislación aplicable.</p>
+                <p><strong>Regulación:</strong> Operamos bajo la autorización y supervisión de la CNSF.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sergio Ayala - Agente Profesional de Seguros. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
