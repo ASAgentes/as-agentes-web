@@ -1,365 +1,227 @@
-/* ===========================
-   AS AGENTES
-   styles.css
-=========================== */
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+:root {
+    --primary-blue: #0f2a4a;
+    --gold: #c5a059;
+    --light-bg: #f5f5f5;
+    --white: #ffffff;
+    --text-dark: #333333;
 }
 
-html{
-    scroll-behavior:smooth;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
 }
 
-body{
-    font-family:'Poppins',sans-serif;
-    background:#f5f7fb;
-    color:#1d2939;
-    line-height:1.6;
+html {
+    scroll-behavior: smooth;
 }
 
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:auto;
+body {
+    color: var(--text-dark);
+    line-height: 1.6;
 }
 
-/*================ HEADER ================*/
-
-.header{
-    position:fixed;
-    width:100%;
-    top:0;
-    left:0;
-    background:#ffffff;
-    box-shadow:0 2px 15px rgba(0,0,0,.08);
-    z-index:1000;
+/* Header */
+header {
+    background-color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
-.header .container{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    height:80px;
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
-.logo{
-    display:flex;
-    align-items:center;
-    text-decoration:none;
-    color:#002b5c;
+.logo {
+    height: 50px;
 }
 
-.logo-as{
-    width:52px;
-    height:52px;
-    border-radius:50%;
-    background:#ff7a00;
-    color:#fff;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-weight:700;
-    margin-right:12px;
+.brand-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--primary-blue);
 }
 
-.logo-text{
-    display:flex;
-    flex-direction:column;
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
 }
 
-.logo-text small{
-    color:#777;
-    font-size:.75rem;
+nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
 }
 
-.menu{
-    list-style:none;
-    display:flex;
-    gap:30px;
+nav a:hover {
+    color: var(--gold);
 }
 
-.menu a{
-    text-decoration:none;
-    color:#002b5c;
-    font-weight:600;
-    transition:.3s;
+/* Secciones Comunes */
+.section {
+    padding: 80px 10%;
 }
 
-.menu a:hover{
-    color:#ff7a00;
+.bg-light {
+    background-color: var(--light-bg);
 }
 
-/*================ HERO ================*/
-
-.hero{
-    padding-top:140px;
-    padding-bottom:90px;
-    background:linear-gradient(135deg,#002b5c,#004b8d);
-    color:white;
+.text-center {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--primary-blue);
 }
 
-.hero-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    align-items:center;
-    gap:60px;
+/* Botones */
+.btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
 }
 
-.tag{
-    display:inline-block;
-    background:#ff7a00;
-    padding:8px 18px;
-    border-radius:30px;
-    margin-bottom:20px;
-    font-weight:600;
+.btn-primary {
+    background-color: var(--primary-blue);
+    color: var(--white);
 }
 
-.hero h1{
-    font-size:3.4rem;
-    line-height:1.1;
-    margin-bottom:25px;
+.btn-primary:hover {
+    background-color: var(--gold);
 }
 
-.hero p{
-    font-size:1.15rem;
-    margin-bottom:35px;
+.btn-secondary {
+    background-color: var(--gold);
+    color: var(--white);
 }
 
-.hero-buttons{
-    display:flex;
-    gap:20px;
+.btn-whatsapp {
+    background-color: #25D366;
+    color: var(--white);
 }
 
-.hero-image img{
-    width:100%;
+/* Hero Section */
+.hero-bg {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #ffffff, #f0f0f0);
 }
 
-/*================ BOTONES ================*/
-
-.btn{
-    display:inline-block;
-    padding:16px 30px;
-    border-radius:10px;
-    text-decoration:none;
-    font-weight:700;
-    transition:.3s;
+.hero-content {
+    flex: 1;
+    padding-right: 50px;
 }
 
-.btn-primary{
-    background:#ff7a00;
-    color:white;
+.hero-content h1 {
+    font-size: 3rem;
+    color: var(--primary-blue);
 }
 
-.btn-primary:hover{
-    background:#ff9500;
+.hero-content h2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 20px;
 }
 
-.btn-outline{
-    border:2px solid white;
-    color:white;
+.hero-image img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid var(--gold);
 }
 
-.btn-outline:hover{
-    background:white;
-    color:#002b5c;
+/* Grids / Tarjetas */
+.grid-4, .grid-3 {
+    display: grid;
+    gap: 20px;
 }
 
-/*================ SECCIONES ================*/
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 
-section{
-    padding:90px 0;
+.card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+    border-top: 4px solid var(--gold);
 }
 
-section h2{
-    text-align:center;
-    font-size:2.3rem;
-    color:#002b5c;
-    margin-bottom:15px;
+.card h4 {
+    color: var(--primary-blue);
+    margin-bottom: 10px;
 }
 
-.section-text{
-    text-align:center;
-    margin-bottom:50px;
-    color:#666;
+/* Filtros Portafolio */
+.filters {
+    text-align: center;
+    margin-bottom: 30px;
 }
 
-/*================ CARDS ================*/
-
-.cards{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:30px;
+.filter-btn {
+    padding: 8px 20px;
+    margin: 5px;
+    border: 2px solid var(--gold);
+    background: transparent;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--primary-blue);
+    border-radius: 20px;
 }
 
-.card{
-    background:white;
-    border-radius:18px;
-    padding:40px 30px;
-    text-align:center;
-    box-shadow:0 10px 25px rgba(0,0,0,.08);
-    transition:.3s;
+.filter-btn.active, .filter-btn:hover {
+    background: var(--gold);
+    color: var(--white);
 }
 
-.card:hover{
-    transform:translateY(-10px);
+/* Highlight Section PPR */
+.highlight-section {
+    background-color: var(--primary-blue);
+    color: var(--white);
 }
 
-.icon{
-    font-size:3rem;
-    margin-bottom:20px;
+.highlight-section h2 {
+    color: var(--gold);
 }
 
-/*================ PROCESO ================*/
-
-.timeline{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:25px;
+/* Footer */
+.footer {
+    background-color: #111;
+    color: #ccc;
+    padding: 50px 10%;
 }
 
-.step{
-    background:white;
-    padding:35px;
-    text-align:center;
-    border-radius:18px;
-    box-shadow:0 8px 20px rgba(0,0,0,.08);
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
 }
 
-.step span{
-    width:50px;
-    height:50px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    background:#ff7a00;
-    color:white;
-    border-radius:50%;
-    margin:auto;
-    margin-bottom:20px;
-    font-weight:bold;
+.footer h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
 }
 
-/*================ FORMULARIO ================*/
-
-form{
-    max-width:700px;
-    margin:auto;
-    display:flex;
-    flex-direction:column;
-    gap:18px;
-}
-
-input,
-select,
-textarea{
-    padding:16px;
-    border:1px solid #ddd;
-    border-radius:10px;
-    font-size:1rem;
-    font-family:Poppins,sans-serif;
-}
-
-textarea{
-    resize:vertical;
-}
-
-/*================ FOOTER ================*/
-
-footer{
-    background:#002b5c;
-    color:white;
-    text-align:center;
-    padding:60px 20px;
-}
-
-footer a{
-    color:#ffb347;
-    text-decoration:none;
-}
-
-.copy{
-    margin-top:20px;
-    font-size:.9rem;
-}
-
-/*================ WHATSAPP ================*/
-
-.whatsapp{
-    position:fixed;
-    right:25px;
-    bottom:25px;
-    width:65px;
-    height:65px;
-    border-radius:50%;
-    background:#25D366;
-    color:white;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    font-size:2rem;
-    text-decoration:none;
-    box-shadow:0 5px 20px rgba(0,0,0,.25);
-}
-
-/*================ RESPONSIVE ================*/
-
-@media(max-width:900px){
-
-.hero-grid,
-.cards,
-.timeline{
-
-grid-template-columns:1fr;
-
-}
-
-.hero{
-
-text-align:center;
-
-}
-
-.hero-buttons{
-
-justify-content:center;
-flex-wrap:wrap;
-
-}
-
-.menu{
-
-display:none;
-
-}
-
-.hero h1{
-
-font-size:2.5rem;
-
-}
-
-}
-/*====================
-ANIMACIONES
-=====================*/
-
-.hidden{
-
-opacity:0;
-
-transform:translateY(60px);
-
-transition:all .8s ease;
-
-}
-
-.show{
-
-opacity:1;
-
-transform:translateY(0);
-
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
 }
