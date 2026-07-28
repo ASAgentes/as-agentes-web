@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -50,172 +49,169 @@
     .nav-links{display:flex; gap:18px; flex-wrap:wrap; color:var(--muted); font-size:14px}
     .nav-links a:hover{color:#fff}
 
-```
-.hero{
-  max-width:1180px; margin:auto; padding:72px 20px 36px;
-  display:grid; grid-template-columns:1.15fr .85fr; gap:28px; align-items:center;
-}
-.hero h1{
-  margin:0 0 14px;
-  font-size:clamp(2.5rem, 5vw, 4.8rem);
-  line-height:1.02;
-  letter-spacing:-1px;
-}
-.hero p{
-  margin:0 0 26px;
-  max-width:680px;
-  color:var(--muted);
-  font-size:1.05rem;
-  line-height:1.7;
-}
-.cta-row{display:flex; gap:14px; flex-wrap:wrap}
-.btn{
-  display:inline-flex; align-items:center; justify-content:center;
-  padding:14px 22px; border-radius:14px; font-weight:700;
-  border:1px solid transparent; transition:.2s ease;
-}
-.btn-primary{background:var(--accent); color:#111}
-.btn-primary:hover{transform:translateY(-1px); filter:brightness(1.02)}
-.btn-secondary{border-color:var(--line); background:rgba(255,255,255,.03)}
-.btn-secondary:hover{border-color:rgba(255,255,255,.24); background:rgba(255,255,255,.06)}
+    .hero{
+      max-width:1180px; margin:auto; padding:72px 20px 36px;
+      display:grid; grid-template-columns:1.15fr .85fr; gap:28px; align-items:center;
+    }
+    .hero h1{
+      margin:0 0 14px;
+      font-size:clamp(2.5rem, 5vw, 4.8rem);
+      line-height:1.02;
+      letter-spacing:-1px;
+    }
+    .hero p{
+      margin:0 0 26px;
+      max-width:680px;
+      color:var(--muted);
+      font-size:1.05rem;
+      line-height:1.7;
+    }
+    .cta-row{display:flex; gap:14px; flex-wrap:wrap}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:14px 22px; border-radius:14px; font-weight:700;
+      border:1px solid transparent; transition:.2s ease;
+    }
+    .btn-primary{background:var(--accent); color:#111}
+    .btn-primary:hover{transform:translateY(-1px); filter:brightness(1.02)}
+    .btn-secondary{border-color:var(--line); background:rgba(255,255,255,.03)}
+    .btn-secondary:hover{border-color:rgba(255,255,255,.24); background:rgba(255,255,255,.06)}
 
-.hero-card{
-  background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
-  border:1px solid var(--line);
-  border-radius:28px; padding:26px;
-  box-shadow:var(--shadow);
-}
-.hero-card h3{margin:0 0 12px; font-size:1.1rem}
-.mini{
-  display:grid; gap:12px; margin-top:18px;
-}
-.mini-item{
-  padding:14px 16px;
-  background:rgba(255,255,255,.04);
-  border:1px solid var(--line);
-  border-radius:16px;
-  color:var(--muted);
-  font-size:.96rem;
-}
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--line);
+      border-radius:28px; padding:26px;
+      box-shadow:var(--shadow);
+    }
+    .hero-card h3{margin:0 0 12px; font-size:1.1rem}
+    .mini{
+      display:grid; gap:12px; margin-top:18px;
+    }
+    .mini-item{
+      padding:14px 16px;
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      border-radius:16px;
+      color:var(--muted);
+      font-size:.96rem;
+    }
 
-.section{
-  max-width:1180px; margin:auto; padding:18px 20px 56px;
-}
-.section-title{
-  font-size:1.9rem; margin:0 0 10px;
-}
-.section-subtitle{
-  margin:0 0 24px; color:var(--muted); line-height:1.6;
-}
-.grid{
-  display:grid; grid-template-columns:repeat(3, 1fr); gap:18px;
-}
-.card{
-  background:rgba(255,255,255,.04);
-  border:1px solid var(--line);
-  border-radius:22px;
-  padding:22px;
-  box-shadow:var(--shadow);
-}
-.card h3{margin:0 0 8px}
-.card p{margin:0; color:var(--muted); line-height:1.6}
+    .section{
+      max-width:1180px; margin:auto; padding:18px 20px 56px;
+    }
+    .section-title{
+      font-size:1.9rem; margin:0 0 10px;
+    }
+    .section-subtitle{
+      margin:0 0 24px; color:var(--muted); line-height:1.6;
+    }
+    .grid{
+      display:grid; grid-template-columns:repeat(3, 1fr); gap:18px;
+    }
+    .card{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+    .card h3{margin:0 0 8px}
+    .card p{margin:0; color:var(--muted); line-height:1.6}
 
-.process{
-  display:grid; grid-template-columns:repeat(4, 1fr); gap:18px;
-}
-.step{
-  padding:20px;
-  border-radius:20px;
-  background:rgba(255,255,255,.04);
-  border:1px solid var(--line);
-}
-.step span{
-  display:inline-flex; width:34px; height:34px; align-items:center; justify-content:center;
-  border-radius:10px; background:rgba(255,184,77,.14); color:var(--accent); font-weight:800;
-  margin-bottom:12px;
-}
-.step h4{margin:0 0 8px}
-.step p{margin:0; color:var(--muted); line-height:1.6}
+    .process{
+      display:grid; grid-template-columns:repeat(4, 1fr); gap:18px;
+    }
+    .step{
+      padding:20px;
+      border-radius:20px;
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+    }
+    .step span{
+      display:inline-flex; width:34px; height:34px; align-items:center; justify-content:center;
+      border-radius:10px; background:rgba(255,184,77,.14); color:var(--accent); font-weight:800;
+      margin-bottom:12px;
+    }
+    .step h4{margin:0 0 8px}
+    .step p{margin:0; color:var(--muted); line-height:1.6}
 
-.form-wrap{
-  display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start;
-}
-form{
-  background:rgba(255,255,255,.04);
-  border:1px solid var(--line);
-  border-radius:24px;
-  padding:24px;
-  box-shadow:var(--shadow);
-}
-.fields{display:grid; grid-template-columns:1fr 1fr; gap:12px}
-.fields .full{grid-column:1 / -1}
-input, select, textarea{
-  width:100%;
-  border:1px solid rgba(255,255,255,.14);
-  background:rgba(8,16,29,.86);
-  color:var(--text);
-  border-radius:14px;
-  padding:14px 14px;
-  outline:none;
-  font-size:15px;
-}
-textarea{min-height:120px; resize:vertical}
-input:focus, select:focus, textarea:focus{border-color:rgba(77,163,255,.65)}
-label{display:block; margin:0 0 6px; color:var(--muted); font-size:14px}
-.field{display:flex; flex-direction:column}
-.form-note{
-  margin-top:12px; color:var(--muted); font-size:.92rem; line-height:1.5;
-}
+    .form-wrap{
+      display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start;
+    }
+    form{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:24px;
+      box-shadow:var(--shadow);
+    }
+    .fields{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    .fields .full{grid-column:1 / -1}
+    input, select, textarea{
+      width:100%;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(8,16,29,.86);
+      color:var(--text);
+      border-radius:14px;
+      padding:14px 14px;
+      outline:none;
+      font-size:15px;
+    }
+    textarea{min-height:120px; resize:vertical}
+    input:focus, select:focus, textarea:focus{border-color:rgba(77,163,255,.65)}
+    label{display:block; margin:0 0 6px; color:var(--muted); font-size:14px}
+    .field{display:flex; flex-direction:column}
+    .form-note{
+      margin-top:12px; color:var(--muted); font-size:.92rem; line-height:1.5;
+    }
 
-.contact-box{
-  background:linear-gradient(180deg, rgba(77,163,255,.12), rgba(255,255,255,.04));
-  border:1px solid var(--line);
-  border-radius:24px;
-  padding:24px;
-  box-shadow:var(--shadow);
-}
-.contact-box p{color:var(--muted); line-height:1.7}
-.contact-list{
-  margin:18px 0 0; padding:0; list-style:none; display:grid; gap:10px;
-  color:var(--text);
-}
-.contact-list li{
-  padding:14px 16px;
-  border-radius:14px;
-  background:rgba(255,255,255,.04);
-  border:1px solid var(--line);
-}
+    .contact-box{
+      background:linear-gradient(180deg, rgba(77,163,255,.12), rgba(255,255,255,.04));
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:24px;
+      box-shadow:var(--shadow);
+    }
+    .contact-box p{color:var(--muted); line-height:1.7}
+    .contact-list{
+      margin:18px 0 0; padding:0; list-style:none; display:grid; gap:10px;
+      color:var(--text);
+    }
+    .contact-list li{
+      padding:14px 16px;
+      border-radius:14px;
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+    }
 
-.footer{
-  padding:26px 20px 40px;
-  text-align:center;
-  color:var(--muted);
-  border-top:1px solid var(--line);
-  margin-top:30px;
-}
+    .footer{
+      padding:26px 20px 40px;
+      text-align:center;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+      margin-top:30px;
+    }
 
-.whatsapp{
-  position:fixed;
-  right:18px; bottom:18px;
-  width:58px; height:58px; border-radius:50%;
-  display:grid; place-items:center;
-  background:#25d366; color:#fff; font-size:30px;
-  box-shadow:0 14px 30px rgba(37,211,102,.35);
-  z-index:60;
-}
+    .whatsapp{
+      position:fixed;
+      right:18px; bottom:18px;
+      width:58px; height:58px; border-radius:50%;
+      display:grid; place-items:center;
+      background:#25d366; color:#fff; font-size:30px;
+      box-shadow:0 14px 30px rgba(37,211,102,.35);
+      z-index:60;
+    }
 
-@media (max-width: 980px){
-  .hero, .form-wrap, .grid, .process{grid-template-columns:1fr}
-  .nav-inner{flex-direction:column; align-items:flex-start}
-}
-@media (max-width: 640px){
-  .fields{grid-template-columns:1fr}
-  .hero{padding-top:42px}
-  .nav-links{gap:12px}
-  .hero h1{font-size:2.4rem}
-}
-```
-
+    @media (max-width: 980px){
+      .hero, .form-wrap, .grid, .process{grid-template-columns:1fr}
+      .nav-inner{flex-direction:column; align-items:flex-start}
+    }
+    @media (max-width: 640px){
+      .fields{grid-template-columns:1fr}
+      .hero{padding-top:42px}
+      .nav-links{gap:12px}
+      .hero h1{font-size:2.4rem}
+    }
   </style>
 </head>
 <body>
@@ -247,128 +243,124 @@ label{display:block; margin:0 0 6px; color:var(--muted); font-size:14px}
         </div>
       </div>
 
-```
-  <aside class="hero-card">
-    <h3>¿Qué te ofrezco?</h3>
-    <div class="mini">
-      <div class="mini-item">• Seguros de vida y protección familiar</div>
-      <div class="mini-item">• Plan Personal de Retiro (PPR)</div>
-      <div class="mini-item">• Ahorro y planeación financiera</div>
-      <div class="mini-item">• Atención para citas por WhatsApp o formulario</div>
-    </div>
-  </aside>
-</section>
-
-<section class="section" id="servicios">
-  <h2 class="section-title">Servicios</h2>
-  <p class="section-subtitle">Una base simple, clara y enfocada en generar confianza desde la primera visita.</p>
-  <div class="grid">
-    <article class="card">
-      <h3>Seguro de Vida</h3>
-      <p>Protección para tu familia ante imprevistos y respaldo financiero en momentos críticos.</p>
-    </article>
-    <article class="card">
-      <h3>PPR</h3>
-      <p>Planeación para retiro con visión de largo plazo y enfoque patrimonial.</p>
-    </article>
-    <article class="card">
-      <h3>Ahorro / Protección</h3>
-      <p>Soluciones personalizadas según tu etapa de vida, presupuesto y objetivo.</p>
-    </article>
-  </div>
-</section>
-
-<section class="section" id="proceso">
-  <h2 class="section-title">Proceso de asesoría</h2>
-  <p class="section-subtitle">Este flujo es el que ya tienes en mente: simple y directo.</p>
-  <div class="process">
-    <div class="step">
-      <span>1</span>
-      <h4>Me contactas</h4>
-      <p>Por formulario o WhatsApp.</p>
-    </div>
-    <div class="step">
-      <span>2</span>
-      <h4>Reviso tu caso</h4>
-      <p>Identifico lo que realmente necesitas.</p>
-    </div>
-    <div class="step">
-      <span>3</span>
-      <h4>Te doy propuesta</h4>
-      <p>Te explico opciones claras y sencillas.</p>
-    </div>
-    <div class="step">
-      <span>4</span>
-      <h4>Agendamos cita</h4>
-      <p>Seguimos por llamada, Meet o WhatsApp.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="contacto">
-  <h2 class="section-title">Contacto</h2>
-  <p class="section-subtitle">Por ahora lo dejamos listo para capturar prospectos. Después conectamos Google Sheets.</p>
-
-  <div class="form-wrap">
-    <form>
-      <div class="fields">
-        <div class="field">
-          <label for="nombre">Nombre</label>
-          <input id="nombre" type="text" placeholder="Tu nombre completo" />
+      <aside class="hero-card">
+        <h3>¿Qué te ofrezco?</h3>
+        <div class="mini">
+          <div class="mini-item">• Seguros de vida y protección familiar</div>
+          <div class="mini-item">• Plan Personal de Retiro (PPR)</div>
+          <div class="mini-item">• Ahorro y planeación financiera</div>
+          <div class="mini-item">• Atención para citas por WhatsApp o formulario</div>
         </div>
-        <div class="field">
-          <label for="telefono">Teléfono</label>
-          <input id="telefono" type="tel" placeholder="993 207 8217" />
+      </aside>
+    </section>
+
+    <section class="section" id="servicios">
+      <h2 class="section-title">Servicios</h2>
+      <p class="section-subtitle">Una base simple, clara y enfocada en generar confianza desde la primera visita.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Seguro de Vida</h3>
+          <p>Protección para tu familia ante imprevistos y respaldo financiero en momentos críticos.</p>
+        </article>
+        <article class="card">
+          <h3>PPR</h3>
+          <p>Planeación para retiro con visión de largo plazo y enfoque patrimonial.</p>
+        </article>
+        <article class="card">
+          <h3>Ahorro / Protección</h3>
+          <p>Soluciones personalizadas según tu etapa de vida, presupuesto y objetivo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="proceso">
+      <h2 class="section-title">Proceso de asesoría</h2>
+      <p class="section-subtitle">Este flujo es el que ya tienes en mente: simple y directo.</p>
+      <div class="process">
+        <div class="step">
+          <span>1</span>
+          <h4>Me contactas</h4>
+          <p>Por formulario o WhatsApp.</p>
         </div>
-        <div class="field">
-          <label for="correo">Correo</label>
-          <input id="correo" type="email" placeholder="correo@ejemplo.com" />
+        <div class="step">
+          <span>2</span>
+          <h4>Reviso tu caso</h4>
+          <p>Identifico lo que realmente necesitas.</p>
         </div>
-        <div class="field">
-          <label for="servicio">Servicio de interés</label>
-          <select id="servicio">
-            <option>Seguro de Vida</option>
-            <option>PPR</option>
-            <option>Ahorro / Protección</option>
-            <option>Otro</option>
-          </select>
+        <div class="step">
+          <span>3</span>
+          <h4>Te doy propuesta</h4>
+          <p>Te explico opciones claras y sencillas.</p>
         </div>
-        <div class="field full">
-          <label for="mensaje">Mensaje</label>
-          <textarea id="mensaje" placeholder="Cuéntame brevemente qué necesitas"></textarea>
+        <div class="step">
+          <span>4</span>
+          <h4>Agendamos cita</h4>
+          <p>Seguimos por llamada, Meet o WhatsApp.</p>
         </div>
       </div>
-      <div style="margin-top:14px;">
-        <a class="btn btn-primary" href="https://wa.me/529932078217" target="_blank" rel="noopener">Enviar por WhatsApp</a>
-      </div>
-      <div class="form-note">
-        Más adelante este formulario lo conectamos a Google Sheets sin cambiar el diseño.
-      </div>
-    </form>
+    </section>
 
-    <div class="contact-box">
-      <h3>AS Agentes</h3>
-      <p>
-        Si prefieres hablar directo, escríbeme y te respondo personalmente.
-        El objetivo de esta versión es dejar la página lista y funcional, sin agregar nada más.
-      </p>
-      <ul class="contact-list">
-        <li>WhatsApp: 993 207 8217</li>
-        <li>Enfoque: seguros, retiro y protección financiera</li>
-        <li>Estilo: profesional, simple y directo</li>
-      </ul>
-    </div>
-  </div>
-</section>
-```
+    <section class="section" id="contacto">
+      <h2 class="section-title">Contacto</h2>
+      <p class="section-subtitle">Por ahora lo dejamos listo para capturar prospectos. Después conectamos Google Sheets.</p>
 
+      <div class="form-wrap">
+        <form>
+          <div class="fields">
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" type="text" placeholder="Tu nombre completo" />
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" type="tel" placeholder="993 207 8217" />
+            </div>
+            <div class="field">
+              <label for="correo">Correo</label>
+              <input id="correo" type="email" placeholder="correo@ejemplo.com" />
+            </div>
+            <div class="field">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio">
+                <option>Seguro de Vida</option>
+                <option>PPR</option>
+                <option>Ahorro / Protección</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" placeholder="Cuéntame brevemente qué necesitas"></textarea>
+            </div>
+          </div>
+          <div style="margin-top:14px;">
+            <a class="btn btn-primary" href="https://wa.me/529932078217" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+          </div>
+          <div class="form-note">
+            Más adelante este formulario lo conectamos a Google Sheets sin cambiar el diseño.
+          </div>
+        </form>
+
+        <div class="contact-box">
+          <h3>AS Agentes</h3>
+          <p>
+            Si prefieres hablar directo, escríbeme y te respondo personalmente.
+            El objetivo de esta versión es dejar la página lista y funcional, sin agregar nada más.
+          </p>
+          <ul class="contact-list">
+            <li>WhatsApp: 993 207 8217</li>
+            <li>Enfoque: seguros, retiro y protección financiera</li>
+            <li>Estilo: profesional, simple y directo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     © 2026 AS Agentes. Protege tu presente. Construye tu futuro.
   </footer>
 
-<a class="whatsapp" href="https://wa.me/529932078217" target="_blank" rel="noopener" aria-label="WhatsApp">⌁</a>
-
+  <a class="whatsapp" href="https://wa.me/529932078217" target="_blank" rel="noopener" aria-label="WhatsApp">⌁</a>
 </body>
 </html>
